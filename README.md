@@ -1,4 +1,4 @@
-## 💫 About Me:
+
 ## 👨‍💻 About Me<br><br>🎓 ECE Student at SR University (2026)  <br>💻 Skilled in Python, Java, SQL, JavaScript, and MATLAB  <br>🔌 Interested in Embedded Systems, IoT, and Software Development  <br><br>I love solving real-world problems through technology. My focus is on building scalable software solutions while also exploring hardware-software integration through embedded projects.<br><br>Currently enhancing my knowledge in Data Structures, System Design, and backend development.<br>
 
 
